@@ -1,10 +1,10 @@
-# Übersicht
+# Overview
 
 ### Features
-- Web Startseite mit Inhalte aus intro.json und profile.json Dateien generieren.
-- PDF mit Inhalte aus intro.json und profile.json Dateien generieren.
+- Generate web landing page content based on JSON files.
+- Generate application PDF document with the same JSON data as the web site. The PDF page layout is configured by JSON file.
 
-## Data flow Übersicht
+## Data flow
 ![](https://github.com/RePetFFM/sf-application-md/blob/f5f5bd54c2faad5b0e766b1dc665c7bcc050af30/documents/diagramms/app-overview.png)
 
 ## JSON files
