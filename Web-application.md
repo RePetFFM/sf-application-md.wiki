@@ -1,8 +1,8 @@
 # Overview
 
 ### Features
-- Generate web landing page content based on JSON files.
-- Generate application PDF document with the same JSON data as the web site. The PDF page layout is configured by JSON file.
+- Generates web landing page content based on JSON files.
+- Generates PDF document with the same JSON data as the web page. The layout is configured by JSON file, for each PDF pages.
 
 ## Data flow
 ![](https://github.com/RePetFFM/sf-application-md/blob/f5f5bd54c2faad5b0e766b1dc665c7bcc050af30/documents/diagramms/app-overview.png)
