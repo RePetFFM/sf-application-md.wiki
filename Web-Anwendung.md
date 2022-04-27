@@ -11,18 +11,22 @@
 
 ### Intro
 The intro.json file contains all the information to generate the intro section.
+
 Filelocation: ./src/app/data/intro.json
 
 ### Profile
 The profile.json file contains all the information to generate an curriculum vitae content.
+
 Filelocation: ./src/app/data/profile.json
 
 ### PDF document page description
 The pages.json file define the pages. For each pages, a page layout file must be assigned.
+
 Filelocation: ./src/app/htdocs/pdf_layout/bewerbung/pages.json
 
 ### PDF page layout description
 The layout description json files defines the content of each pages. It contains layout information, defines the data provider and configuration attributes.
+
 Example layous:
 - ./src/app/htdocs/pdf_layout/bewerbung/layout_einleitung.json
 - ./src/app/htdocs/pdf_layout/bewerbung/layout_profil.json
