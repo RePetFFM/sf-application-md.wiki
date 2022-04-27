@@ -9,7 +9,8 @@
 
 ### JSON files
 
-`{
+`
+{
     "sections":
     {
         "salutation": "Hallo,\n\n",
