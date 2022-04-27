@@ -31,12 +31,6 @@ Quelle: https://de.wikipedia.org/wiki/Bewerbung
 - Welche sind meine schwächen, welche können verbessert werden.
 - Was erwarte ich von MD als Arbeitgeber.
 
-### minimal
-
-### optimal
-
-### maximal
-
 # Ideen für Bewerbungsunterlagen etc.
 
 * Bewerbung in zwei Teilen aufteilen
