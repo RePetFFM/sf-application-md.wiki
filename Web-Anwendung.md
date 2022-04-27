@@ -27,7 +27,7 @@ Filelocation: ./src/app/htdocs/pdf_layout/bewerbung/pages.json
 ### PDF page layout description
 The layout description json files defines the content of each pages. It contains layout information, defines the data provider and configuration attributes.
 
-Example layous:
+Example layouts:
 - ./src/app/htdocs/pdf_layout/bewerbung/layout_einleitung.json
 - ./src/app/htdocs/pdf_layout/bewerbung/layout_profil.json
 
